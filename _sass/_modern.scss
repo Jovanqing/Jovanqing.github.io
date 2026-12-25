@@ -491,12 +491,25 @@ a.author__org {
   img { display: block; width: 100%; height: auto; }
 }
 
+.sidebar .author__focus { display: none; } // desktop sidebar only; the phone header is already full
+
 @media (min-width: 925px) { // desktop: portrait, names, role, logo and links share one centre line
   .sidebar .author__content { text-align: center; }
   .sidebar .author__avatar img { display: block; margin: 0 auto; }
   .sidebar .author__name-zh { text-indent: 0.2em; } // offsets the trailing letter-spacing
   .sidebar .author__bio { margin-bottom: 8px; }
-  a.author__org { margin: 10px auto 18px; }
+  a.author__org { margin: 10px auto 14px; }
+  .sidebar .author__focus {
+    display: block;
+    margin: 0 0 16px;
+    padding: 12px 0;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-muted);
+    text-wrap: balance;
+  }
   .sidebar .author__urls { width: max-content; max-width: 100%; margin: 0 auto; }
 }
 
