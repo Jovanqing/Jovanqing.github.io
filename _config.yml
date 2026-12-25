@@ -24,6 +24,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Yongqing Jiang"
+  name_zh          : "江永清"
   avatar           : "images/Yongqing.jpg?v=4"
   bio              : "Civil Engineering & Computer Science | AI‑driven Intelligent Infrastructure"
   location         : "Singapore"

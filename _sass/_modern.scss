@@ -434,6 +434,47 @@ a.badge:hover {
   }
 }
 
+/* Phone: the long lab badge wraps like text, so it neither overflows nor strands the period */
+@media (max-width: 600px) {
+  a.affil-badge.affil-badge--long {
+    display: inline;
+    white-space: normal;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+}
+
+/* Sidebar identity: Chinese name and affiliation logo */
+
+.sidebar .author__name { margin-bottom: 2px; }
+
+.author__name-zh {
+  margin: 0 0 6px;
+  font-size: 0.9em;
+  letter-spacing: 0.35em;
+  color: var(--text-muted);
+}
+
+a.author__org {
+  display: block;
+  max-width: 180px;
+  margin: 8px 0 4px;
+  padding: 8px 10px;
+  background: #fff; // the logo's navy lettering needs a light backing; keep its official colours
+  border: 0;
+  border-radius: var(--radius-md);
+  transition: transform var(--transition), box-shadow var(--transition);
+
+  &:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border: 0; }
+
+  img { display: block; width: 100%; height: auto; }
+}
+
+@media (min-width: 925px) {
+  .sidebar .author__bio { margin-bottom: 8px; }
+  a.author__org { margin-bottom: 18px; }
+}
+
 /* News — all items visible in a scrollable box (fixed height + slim scrollbar) */
 
 .news-scroll {
