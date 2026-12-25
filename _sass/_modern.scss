@@ -445,16 +445,6 @@ a.badge:hover {
   }
 }
 
-/* Phone: the long lab badge wraps like text, so it neither overflows nor strands the period */
-@media (max-width: 600px) {
-  a.affil-badge.affil-badge--long {
-    display: inline;
-    white-space: normal;
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
-  }
-}
-
 /* Sidebar identity: Chinese name and affiliation logo */
 
 // Noto Sans SC Bold subset (OFL), self-hosted so the name looks the same on every device
