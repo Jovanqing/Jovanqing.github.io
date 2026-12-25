@@ -360,8 +360,7 @@ Email: <a href="mailto:yong.qingjiang@outlook.com">yong.qingjiang@outlook.com</a
 
 ## 🎖 Honors and Awards
 <ul class="timeline-list">
-  <li><em>2026</em> <a href="http://www.hxeef.cn/hxeefeng/ANNOofLHX2026.html" target="_blank" rel="noopener">Liu Huixian Earthquake Engineering Scholarship Award</a> (<strong>About Ten Awards in 2026; Open to China, the US, Singapore and ANCER Member Centers</strong>)</li>
-  <li><em>2025</em> China Scholarship Council Scholarship for Joint Ph.D. Students (<strong>Fully Funded / National Level</strong>)</li>
+  <li><em>2026</em> Liu Huixian Earthquake Engineering Scholarship Award (<strong>About Ten Awardees Internationally</strong>)</li>
   <li><em>2025</em> Nominee for the Young Elite Scientist Sponsorship Program (<strong>PhD Student Special Track</strong>)</li>
   <li><em>2025</em> Sichuan University PhD Innovation Scholarship (<strong>Top 1%</strong>)</li>
   <li><em>2024</em> Sichuan University PhD Innovation Scholarship (<strong>Top 1%</strong>)</li>
