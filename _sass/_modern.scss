@@ -215,6 +215,12 @@ html, body {
 .sidebar .social-icons .fa-github { // theme paints the brand's near-black, invisible on the dark page
   color: var(--text);
 }
+.icon-hf { // Hugging Face mark (Simple Icons, CC0); Font Awesome 5 has no glyph for it
+  width: 1.25em;  // same box as the fa-fw icons
+  height: 1em;
+  fill: currentColor;
+  vertical-align: -0.125em;
+}
 .sidebar .scholar-badge { // live citation count next to the Google Scholar link
   width: auto; // beats .sidebar img { width: 100% }
   height: 18px;
@@ -493,6 +499,7 @@ a.author__org {
 }
 
 @media (max-width: 924px) { // phone: keep the icon links in one column beside the name, instead of wrapping 3 + 1
+  .author__urls_sm { display: grid; grid-template-columns: auto auto; column-gap: 0.5em; } // 7 links: two short columns
   .author__urls_sm a { display: block; }
 }
 
