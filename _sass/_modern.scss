@@ -212,6 +212,9 @@ html, body {
 .sidebar .author__urls a:hover {
   color: var(--accent);
 }
+.sidebar .social-icons .fa-github { // theme paints the brand's near-black, invisible on the dark page
+  color: var(--text);
+}
 .sidebar .scholar-badge { // live citation count next to the Google Scholar link
   width: auto; // beats .sidebar img { width: 100% }
   height: 18px;
