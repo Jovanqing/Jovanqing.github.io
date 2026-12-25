@@ -20,10 +20,9 @@ Before joining ANGEL, I received my joint Ph.D. from <a class="affil-badge" href
 During my doctoral studies, I gained research experience at the <a href="https://duse.scu.edu.cn/rcpy/sysgk/2015-08-24/100.html" target="_blank" rel="noopener">Key Laboratory of Deep Earth Science and Engineering</a> (SCU) and the <a href="https://www.ntu.edu.sg/ail" target="_blank" rel="noopener">Artificial Intelligence Laboratory</a> (NTU).
 My research lies at the intersection of Civil Engineering and Computer Science, and my research interests include:
 - Vibe Building.
-- Structural Health Monitoring (SHM).
-- AI and Data Science in Engineering.
 - Large Language Models (LLMs) & Vision-Language Models (VLMs).
-- Intelligent and Resilient Infrastructures.
+- AI for Engineering (AI4Engineering).
+- AI for Sustainable and Resilient Infrastructure.
 
 Email: <a href="mailto:yong.qingjiang@outlook.com">yong.qingjiang@outlook.com</a>
 
