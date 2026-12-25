@@ -468,15 +468,10 @@ a.badge:hover {
   @include breakpoint($medium) { font-size: $type-size-3; }
 }
 
-a.author__org {
-  display: block;
+.author__org {
   max-width: 180px;
   margin: 10px 0 4px;
-  border: 0;
   opacity: 0.92;
-  transition: opacity var(--transition);
-
-  &:hover { opacity: 1; border: 0; }
 
   img { display: block; width: 100%; height: auto; }
 }
@@ -488,7 +483,7 @@ a.author__org {
   .sidebar .author__avatar img { display: block; margin: 0 auto; }
   .sidebar .author__name-zh { text-indent: 0.2em; } // offsets the trailing letter-spacing
   .sidebar .author__bio { margin-bottom: 8px; }
-  a.author__org { margin: 10px auto 14px; }
+  .author__org { margin: 10px auto 14px; }
   .sidebar .author__focus {
     display: block;
     margin: 0 0 16px;
