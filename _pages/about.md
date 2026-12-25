@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Yongqing Jiang - Homepage"
-description: "Yongqing Jiang (江永清), Research Scientist at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL), working on Vibe Building and AI for civil engineering: LLMs, VLMs, and structural health monitoring."
+description: "Yongqing Jiang (江永清), Research Scientist at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL), working on Vibe Building, LLMs, AI for Engineering, and sustainable, resilient infrastructure."
 excerpt: "Yongqing Jiang's academic homepage — research, publications, and contact."
 author_profile: true
 redirect_from:
@@ -20,7 +20,7 @@ Before joining ANGEL, I received my joint Ph.D. from <a class="affil-badge" href
 During my doctoral studies, I gained research experience at the <a href="https://duse.scu.edu.cn/rcpy/sysgk/2015-08-24/100.html" target="_blank" rel="noopener">Key Laboratory of Deep Earth Science and Engineering</a> (SCU) and the <a href="https://www.ntu.edu.sg/ail" target="_blank" rel="noopener">Artificial Intelligence Laboratory</a> (NTU).
 My research lies at the intersection of Civil Engineering and Computer Science, and my research interests include:
 - Vibe Building.
-- Large Language Models (LLMs) & Vision-Language Models (VLMs).
+- Large Language Models (LLMs).
 - AI for Engineering (AI4Engineering).
 - AI for Sustainable and Resilient Infrastructure.
 
@@ -29,6 +29,7 @@ Email: <a href="mailto:yong.qingjiang@outlook.com">yong.qingjiang@outlook.com</a
 ## 🔥 News
 <div class="news-scroll">
 <ul class="timeline-list">
+  <li><em>2026.12</em> 🎖️ Selected for the <a href="http://www.hxeef.cn/hxeefeng/ANNOofLHX2026.html" target="_blank" rel="noopener"><strong>2026 Liu Huixian Earthquake Engineering Scholarship Award</strong></a>, one of about ten awards this year, jointly granted by the Huixian Earthquake Engineering Foundation (China) and the US-China Earthquake Engineering Foundation.</li>
   <li><em>2026.11</em> 🗣️ Gave invited talks at the <strong>China-Singapore (Jinan-NTU) Green Technology Research Institute (GreenTRI)</strong>.</li>
   <li><em>2026.10</em> 🚀 We proposed <strong>Vibe Building</strong>, bringing Andrej Karpathy's <a href="https://x.com/karpathy/status/1886192184808149383" target="_blank" rel="noopener">Vibe Coding</a> to the built environment. Our paper <a href="https://arxiv.org/abs/2610.08156" target="_blank" rel="noopener">"Vibe Building"</a> is now on arXiv (<a href="https://yongqingjiang.com/Vibe-Building/" target="_blank" rel="noopener">project page</a> · <a href="https://github.com/Jovanqing/Vibe-Building" target="_blank" rel="noopener">code</a>).</li>
   <li><em>2026.09</em> 🎓 Successfully defended the doctoral dissertation and was awarded the Ph.D. degree. Heartfelt thanks to the supervisors for their invaluable guidance and support.</li>
@@ -359,6 +360,7 @@ Email: <a href="mailto:yong.qingjiang@outlook.com">yong.qingjiang@outlook.com</a
 
 ## 🎖 Honors and Awards
 <ul class="timeline-list">
+  <li><em>2026</em> <a href="http://www.hxeef.cn/hxeefeng/ANNOofLHX2026.html" target="_blank" rel="noopener">Liu Huixian Earthquake Engineering Scholarship Award</a> (<strong>About 10 Awards in 2026</strong>)</li>
   <li><em>2025</em> China Scholarship Council Scholarship for Joint Ph.D. Students (<strong>Fully Funded / National Level</strong>)</li>
   <li><em>2025</em> Nominee for the Young Elite Scientist Sponsorship Program (<strong>PhD Student Special Track</strong>)</li>
   <li><em>2025</em> Sichuan University PhD Innovation Scholarship (<strong>Top 1%</strong>)</li>
