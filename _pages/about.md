@@ -18,9 +18,7 @@ redirect_from:
 Hi there, I’m Yongqing Jiang, a Research Scientist at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL).
 Before joining ANGEL, I received my joint Ph.D. from <a class="affil-badge" href="https://en.scu.edu.cn/" target="_blank" rel="noopener"><img src="/images/SCU_seal.png" alt="Sichuan University logo" width="256" height="256">Sichuan University (SCU)</a> and <a class="affil-badge" href="https://www.ntu.edu.sg/" target="_blank" rel="noopener"><img src="/images/NTU_shield.png" alt="Nanyang Technological University logo" width="199" height="256">Nanyang Technological University (NTU)</a> under the supervision of <a class="prof-link" href="https://acem.scu.edu.cn/info/1282/10761.htm" target="_blank" rel="noopener">**Prof. Kaoshan Dai**</a> and <a class="prof-link" href="https://dr.ntu.edu.sg/entities/person/Shen-Zhiqi" target="_blank" rel="noopener">**Prof. Zhiqi Shen**</a>.
 During my doctoral studies, I gained research experience at the <a href="https://duse.scu.edu.cn/rcpy/sysgk/2015-08-24/100.html" target="_blank" rel="noopener">Key Laboratory of Deep Earth Science and Engineering</a> (SCU) and the <a href="https://www.ntu.edu.sg/ail" target="_blank" rel="noopener">Artificial Intelligence Laboratory</a> (NTU).
-
-My research lies at the intersection of Civil Engineering and Computer Science, applying artificial intelligence and deep learning
-to intelligent infrastructure systems. My research interests include:
+My research lies at the intersection of Civil Engineering and Computer Science, and my research interests include:
 - Vibe Building.
 - Structural Health Monitoring (SHM).
 - AI and Data Science in Engineering.
