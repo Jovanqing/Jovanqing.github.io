@@ -446,13 +446,25 @@ a.badge:hover {
 
 /* Sidebar identity: Chinese name and affiliation logo */
 
+// Noto Sans SC Bold subset (OFL), self-hosted so the name looks the same on every device
+@font-face {
+  font-family: "Name ZH";
+  src: url("/assets/fonts/name-zh.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
 .sidebar .author__name { margin-bottom: 2px; }
 
-.author__name-zh {
+.sidebar .author__name-zh { // same size and weight as the English name
   margin: 0 0 6px;
-  font-size: 0.9em;
-  letter-spacing: 0.35em;
-  color: var(--text-muted);
+  font-family: "Name ZH", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: $type-size-4;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.2em;
+
+  @include breakpoint($medium) { font-size: $type-size-3; }
 }
 
 a.author__org {
@@ -468,9 +480,17 @@ a.author__org {
   img { display: block; width: 100%; height: auto; }
 }
 
-@media (min-width: 925px) {
+@media (min-width: 925px) { // desktop: portrait, names, role, logo and links share one centre line
+  .sidebar .author__content { text-align: center; }
+  .sidebar .author__avatar img { display: block; margin: 0 auto; }
+  .sidebar .author__name-zh { text-indent: 0.2em; } // offsets the trailing letter-spacing
   .sidebar .author__bio { margin-bottom: 8px; }
-  a.author__org { margin-bottom: 18px; }
+  a.author__org { margin: 10px auto 18px; }
+  .sidebar .author__urls { width: max-content; max-width: 100%; margin: 0 auto; }
+}
+
+@media (max-width: 924px) { // phone: keep the icon links in one column beside the name, instead of wrapping 3 + 1
+  .author__urls_sm a { display: block; }
 }
 
 /* News — all items visible in a scrollable box (fixed height + slim scrollbar) */
