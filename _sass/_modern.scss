@@ -458,14 +458,12 @@ a.badge:hover {
 a.author__org {
   display: block;
   max-width: 180px;
-  margin: 8px 0 4px;
-  padding: 8px 10px;
-  background: #fff; // the logo's navy lettering needs a light backing; keep its official colours
+  margin: 10px 0 4px;
   border: 0;
-  border-radius: var(--radius-md);
-  transition: transform var(--transition), box-shadow var(--transition);
+  opacity: 0.92;
+  transition: opacity var(--transition);
 
-  &:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border: 0; }
+  &:hover { opacity: 1; border: 0; }
 
   img { display: block; width: 100%; height: auto; }
 }

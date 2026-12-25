@@ -12,15 +12,12 @@
     <h3 class="author__name">{{ author.name }}</h3>
     {% if author.name_zh %}<p class="author__name-zh" lang="zh-CN">{{ author.name_zh }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
-    <a class="author__org" href="https://www.ntu.edu.sg/" target="_blank" rel="noopener"><img src="/images/NTU_logo.png" alt="Nanyang Technological University, Singapore" width="720" height="258"></a>
+    <a class="author__org" href="https://www.ntu.edu.sg/" target="_blank" rel="noopener"><img src="/images/NTU_logo_dark.png" alt="Nanyang Technological University, Singapore" width="720" height="258"></a>
   </div>
 
   <div class="author__urls-wrapper">
     <!-- <button class="btn btn--inverse">More Info & Contact</button> -->
     <ul class="author__urls social-icons">
-      {% if site.description %}
-        <li><div style="white-space: normal; margin-bottom: 1em;">{{ site.description }}</div></li>
-      {% endif %}
       {% if author.location %}
         <li><i class="fas fa-fw fa-map-marker" aria-hidden="true"></i> {{ author.location }}</li>
       {% endif %}
