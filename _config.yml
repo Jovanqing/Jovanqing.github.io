@@ -7,10 +7,10 @@
 
 # Site Settings
 title                    : "Yongqing Jiang | 江永清"
-description              : "Yongqing Jiang (江永清) — Research Scientist at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL). Ph.D. (SCU & NTU). Research at the intersection of Civil Engineering and Computer Science: Vibe Building, large language models, computer vision and multimodal learning, and AI for sustainable and resilient infrastructure."
+description              : "Yongqing Jiang (江永清) — Research Scientist at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL). Ph.D. (SCU & NTU). Research at the intersection of Civil Engineering and Computer Science: Vibe Building, large language models, agentic reinforcement learning (Agentic RL), and AI for sustainable and resilient infrastructure."
 url                      : "https://yongqingjiang.com"
 locale                   : "en_US"
-keywords                 : "Yongqing Jiang, 江永清, Vibe Building, Vibe Coding, Alibaba-NTU Global e-Sustainability CorpLab, ANGEL, Sichuan University, Nanyang Technological University, SCU, NTU, Civil Engineering, Computer Science, AI for Engineering, AI4Engineering, AI for Sustainability, Resilient Infrastructure, Large Language Models, Vision-Language Models, Computer Vision, Multimodal Learning, Intelligent Infrastructure, Earthquake Engineering"
+keywords                 : "Yongqing Jiang, 江永清, Vibe Building, Vibe Coding, Alibaba-NTU Global e-Sustainability CorpLab, ANGEL, Sichuan University, Nanyang Technological University, SCU, NTU, Civil Engineering, Computer Science, AI for Engineering, AI4Engineering, AI for Sustainability, Resilient Infrastructure, Large Language Models, Vision-Language Models, Agentic Reinforcement Learning, Agentic RL, LLM Agents, Intelligent Infrastructure, Earthquake Engineering"
 repository               : "Jovanqing/Jovanqing.github.io"
 
 # google analytics

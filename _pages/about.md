@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Yongqing Jiang - Homepage"
-description: "Yongqing Jiang (江永清), Research Scientist at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL), working on Vibe Building, LLMs, computer vision, and AI for sustainable and resilient infrastructure."
+description: "Yongqing Jiang (江永清), Research Scientist at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL), working on Vibe Building, LLMs, Agentic RL, and AI for sustainable and resilient infrastructure."
 excerpt: "Yongqing Jiang's academic homepage — research, publications, and contact."
 author_profile: true
 redirect_from:
@@ -21,7 +21,7 @@ During my doctoral studies, I gained research experience at the <a href="https:/
 My research lies at the intersection of Civil Engineering and Computer Science, and my research interests include:
 - Vibe Building.
 - Large Language Models (LLMs).
-- Computer Vision and Multimodal Learning.
+- Agentic Reinforcement Learning (Agentic RL).
 - AI for Sustainable and Resilient Infrastructure.
 
 Email: <a href="mailto:yong.qingjiang@outlook.com">yong.qingjiang@outlook.com</a>
