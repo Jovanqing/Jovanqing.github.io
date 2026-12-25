@@ -212,10 +212,12 @@ html, body {
 .sidebar .author__urls a:hover {
   color: var(--accent);
 }
-.sidebar .social-icons .fa-github { // theme paints the brand's near-black, invisible on the dark page
+.sidebar .social-icons .fa-linkedin,
+.sidebar .social-icons .fa-github { // one colour for all icons; brand blue / near-black stand out or vanish
   color: var(--text);
 }
-.icon-hf { // Hugging Face mark (Simple Icons, CC0); Font Awesome 5 has no glyph for it
+.icon-hf__hand { stroke: var(--bg); stroke-width: 1.6; } // gap between hands and face
+.icon-hf { // Hugging Face: Font Awesome 5 has no glyph for it
   width: 1.25em;  // same box as the fa-fw icons
   height: 1em;
   fill: currentColor;
