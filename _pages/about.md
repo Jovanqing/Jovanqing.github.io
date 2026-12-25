@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Yongqing Jiang - Homepage"
-description: "Yongqing Jiang (江永清), SCU-NTU Joint PhD student working on Vibe Building and AI for civil engineering: LLMs, VLMs, and structural health monitoring."
+description: "Yongqing Jiang (江永清), Research Scientist at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL), working on Vibe Building and AI for civil engineering: LLMs, VLMs, and structural health monitoring."
 excerpt: "Yongqing Jiang's academic homepage — research, publications, and contact."
 author_profile: true
 redirect_from:
@@ -11,11 +11,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-<h1 class="visually-hidden">Yongqing Jiang (江永清) — SCU-NTU Joint PhD Student in AI for Civil Engineering</h1>
+<h1 class="visually-hidden">Yongqing Jiang (江永清) — Research Scientist in AI for Civil Engineering</h1>
 
 ## 👤 About Me
 
-Hi there, I’m Yongqing Jiang, a joint PhD student at <a class="affil-badge" href="https://en.scu.edu.cn/" target="_blank" rel="noopener"><img src="/images/SCU_seal.png" alt="Sichuan University logo" width="256" height="256">Sichuan University (SCU)</a> and <a class="affil-badge" href="https://www.ntu.edu.sg/" target="_blank" rel="noopener"><img src="/images/NTU_shield.png" alt="Nanyang Technological University logo" width="199" height="256">Nanyang Technological University (NTU)</a> <span style="white-space:nowrap">under the supervision of</span> <a class="prof-link" href="https://acem.scu.edu.cn/info/1282/10761.htm" target="_blank" rel="noopener">**Prof. Kaoshan Dai**</a> and <a class="prof-link" href="https://dr.ntu.edu.sg/entities/person/Shen-Zhiqi" target="_blank" rel="noopener">**Prof. Zhiqi Shen**</a>.
+Hi there, I’m Yongqing Jiang, a Research Scientist at the <a class="affil-badge" href="https://www.ntu.edu.sg/news/detail/new-alibaba-ntu-corporate-lab-to-advance-green-digital-technologies" target="_blank" rel="noopener">Alibaba-NTU Global e-Sustainability CorpLab (ANGEL)</a>.
+I earned my joint PhD at <a class="affil-badge" href="https://en.scu.edu.cn/" target="_blank" rel="noopener"><img src="/images/SCU_seal.png" alt="Sichuan University logo" width="256" height="256">Sichuan University (SCU)</a> and <a class="affil-badge" href="https://www.ntu.edu.sg/" target="_blank" rel="noopener"><img src="/images/NTU_shield.png" alt="Nanyang Technological University logo" width="199" height="256">Nanyang Technological University (NTU)</a> <span style="white-space:nowrap">under the supervision of</span> <a class="prof-link" href="https://acem.scu.edu.cn/info/1282/10761.htm" target="_blank" rel="noopener">**Prof. Kaoshan Dai**</a> (<a href="https://duse.scu.edu.cn/rcpy/sysgk/2015-08-24/100.html" target="_blank" rel="noopener">Key Laboratory of Deep Earth Science and Engineering</a>) and <a class="prof-link" href="https://dr.ntu.edu.sg/entities/person/Shen-Zhiqi" target="_blank" rel="noopener">**Prof. Zhiqi Shen**</a> (<a href="https://www.ntu.edu.sg/ail" target="_blank" rel="noopener">Artificial Intelligence Laboratory</a>).
 My research resides at the intersection of Civil Engineering and Computer Science.
 Prior to my doctoral studies at SCU and NTU, I gained significant research experience at the Shandong Key Laboratory of Intelligent Building Technology.
 
