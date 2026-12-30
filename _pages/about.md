@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Yongqing Jiang - Homepage"
-description: "Yongqing Jiang (江永清), Postdoctoral Research Fellow at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL), working on Vibe Building, LLMs, Agentic RL, and AI for sustainable and resilient infrastructure."
+description: "Yongqing Jiang (江永清), Postdoctoral Researcher at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL), working on Vibe Building, LLMs, Agentic RL, and AI for sustainable and resilient infrastructure."
 excerpt: "Yongqing Jiang's academic homepage — research, publications, and contact."
 author_profile: true
 redirect_from:
@@ -11,11 +11,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-<h1 class="visually-hidden">Yongqing Jiang (江永清) — Postdoctoral Research Fellow in AI for Civil Engineering</h1>
+<h1 class="visually-hidden">Yongqing Jiang (江永清) — Postdoctoral Researcher in AI for Civil Engineering</h1>
 
 ## 👤 About Me
 
-Hi there, I’m Yongqing Jiang, a Postdoctoral Research Fellow at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL).
+Hi there, I’m Yongqing Jiang, a Postdoctoral Researcher at the Alibaba-NTU Global e-Sustainability CorpLab (ANGEL).
 Before joining ANGEL, I received my joint Ph.D. degree from <a class="affil-badge" href="https://en.scu.edu.cn/" target="_blank" rel="noopener"><img src="/images/SCU_seal.png" alt="Sichuan University logo" width="256" height="256">Sichuan University (SCU)</a> and <a class="affil-badge" href="https://www.ntu.edu.sg/" target="_blank" rel="noopener"><img src="/images/NTU_shield.png" alt="Nanyang Technological University logo" width="199" height="256">Nanyang Technological University (NTU)</a> under the supervision of <a class="prof-link" href="https://acem.scu.edu.cn/info/1282/10761.htm" target="_blank" rel="noopener">**Prof. Kaoshan Dai**</a> and <a class="prof-link" href="https://dr.ntu.edu.sg/entities/person/Shen-Zhiqi" target="_blank" rel="noopener">**Prof. Zhiqi Shen**</a>.
 During my doctoral studies, I gained research experience at the <a href="https://duse.scu.edu.cn/" target="_blank" rel="noopener">Key Laboratory of Deep Earth Science and Engineering</a> (SCU) and the <a href="https://www.ntu.edu.sg/ail" target="_blank" rel="noopener">Artificial Intelligence Laboratory</a> (NTU).
 My research lies at the intersection of Civil Engineering and Computer Science, and my research interests include:
