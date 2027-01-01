@@ -26,5 +26,8 @@ main:
 
   - title: "Projects"
     url: "/#-projects"
+
+  - title: "Service"
+    url: "/#-academic-service"
 #  - title: "Internships"
 #    url: "/#-internships"

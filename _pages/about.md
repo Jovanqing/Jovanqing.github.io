@@ -400,6 +400,19 @@ Email: <a href="mailto:yong.qingjiang@outlook.com">yong.qingjiang@outlook.com</a
   <li><em>Provincial</em> Outstanding Young Innovation Team in Artificial Intelligence and Building Intelligence, Shandong Provincial Higher Education Institutions <span class="tl-role"><span class="tl-role__dash">— </span><strong><em>Key Researcher</em></strong></span></li>
 </ul>
 
+## 🔍 Academic Service
+**Journal Reviewer**
+
+- *Automation in Construction*
+- *Computer-Aided Civil and Infrastructure Engineering*
+- *Journal of Computing in Civil Engineering*
+- *Engineering Structures*
+- *Journal of Building Engineering*
+- *Ocean Engineering*
+- *Expert Systems with Applications*
+- *Image and Vision Computing*
+{: .reviewer-list}
+
 ## 🌍 Visitors
 <div class="visitors-strip">
   <span class="visitors-strip__label">Readers from around the world</span>

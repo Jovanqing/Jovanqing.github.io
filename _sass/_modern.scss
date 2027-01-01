@@ -841,3 +841,9 @@ a.prof-link {
   color: #05070b;
   filter: brightness(1.1);
 }
+
+/* Academic Service */
+@media (min-width: 600px) {
+  .reviewer-list { columns: 2; column-gap: 2em; }
+  .reviewer-list li { break-inside: avoid; }
+}
