@@ -403,15 +403,14 @@ Email: <a href="mailto:yong.qingjiang@outlook.com">yong.qingjiang@outlook.com</a
 ## 🔍 Academic Service
 **Journal Reviewer**
 
-- *Automation in Construction*
-- *Computer-Aided Civil and Infrastructure Engineering*
-- *Journal of Computing in Civil Engineering*
-- *Engineering Structures*
-- *Journal of Building Engineering*
-- *Ocean Engineering*
-- *Expert Systems with Applications*
-- *Image and Vision Computing*
-{: .reviewer-list}
+- <a href="https://www.sciencedirect.com/journal/automation-in-construction" target="_blank" rel="noopener"><em>Automation in Construction</em></a>
+- <a href="https://www.sciencedirect.com/journal/computer-aided-civil-and-infrastructure-engineering" target="_blank" rel="noopener"><em>Computer-Aided Civil and Infrastructure Engineering</em></a>
+- <a href="https://ascelibrary.org/journal/jccee5" target="_blank" rel="noopener"><em>Journal of Computing in Civil Engineering</em></a>
+- <a href="https://www.sciencedirect.com/journal/engineering-structures" target="_blank" rel="noopener"><em>Engineering Structures</em></a>
+- <a href="https://www.sciencedirect.com/journal/journal-of-building-engineering" target="_blank" rel="noopener"><em>Journal of Building Engineering</em></a>
+- <a href="https://www.sciencedirect.com/journal/ocean-engineering" target="_blank" rel="noopener"><em>Ocean Engineering</em></a>
+- <a href="https://www.sciencedirect.com/journal/expert-systems-with-applications" target="_blank" rel="noopener"><em>Expert Systems with Applications</em></a>
+- <a href="https://www.sciencedirect.com/journal/image-and-vision-computing" target="_blank" rel="noopener"><em>Image and Vision Computing</em></a>
 
 ## 🌍 Visitors
 <div class="visitors-strip">
